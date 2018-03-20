@@ -5,7 +5,7 @@ Execute `mvn -DskipTests=true compile && mvn -DskipTests=true install` in openvi
 Run create_image.sh file in openvidu-server/docker/openvidu-server-kms: `sh create_image.sh <version>`
 
 ### Tag image
-docker tag <docker_image_id> councilbox/server-kms:<version>
+`docker tag <docker_image_id> councilbox/server-kms:<version>`
 
 ### Run this image locally `*1`
 Run councilbox_server_kms_docker.sh file in openvidu-server/src/main/resources
